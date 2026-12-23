@@ -33,8 +33,6 @@ I won the challenge with an app I built as my second-semester project.
   I built a desktop video editor and a DaVinci Resolve plugin used by **2,000+ creators and 20+ production houses**. The editor transcribes footage, finds clips by meaning, and assembles a first cut in about **12 minutes**.
 - **Founding Engineer · MicroKahani** · December 2025–June 2026<br>
   I built the video upload and streaming systems for Digital Kalakaar’s short drama platform. Videos on the platform drew **200,000+ views**.
-- **Coencers & PyIce** · 2025<br>
-  I launched my first startup, Coencers, in March and co-founded PyIce, an AI startup, in June.
 - **Student Mentor · ATAL Tinkering Lab** · 2023<br>
   I helped younger students build robots, wire circuits, and learn programming.
 
